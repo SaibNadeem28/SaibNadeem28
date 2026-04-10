@@ -1,0 +1,133 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  background: var(--color-navy-dark);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    105deg,
+    rgba(17, 27, 48, 0.94) 0%,
+    rgba(17, 27, 48, 0.88) 40%,
+    rgba(17, 27, 48, 0.45) 70%,
+    rgba(17, 27, 48, 0.15) 100%
+  );
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  padding-top: var(--nav-height);
+  display: flex;
+  align-items: center;
+  min-height: 100svh;
+}
+
+.textBlock {
+  max-width: 620px;
+  padding-block: 4rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+  padding: 0.35rem 0.85rem;
+  background: rgba(232, 93, 38, 0.12);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(232, 93, 38, 0.25);
+}
+
+.headline {
+  font-family: var(--font-heading);
+  font-size: var(--text-hero);
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.08;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.accentWord {
+  color: var(--color-accent);
+}
+
+.subline {
+  font-size: var(--text-lg);
+  color: rgba(255, 255, 255, 0.72);
+  margin-bottom: 1.5rem;
+  line-height: 1.55;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 2rem;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 100px;
+  padding: 0.3rem 0.85rem;
+}
+
+.badgeIcon {
+  color: #22c55e;
+  font-size: 0.8rem;
+}
+
+.ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Scroll indicator */
+.scrollDown {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.25rem;
+  transition: color var(--transition-fast);
+}
+
+.scrollDown:hover {
+  color: var(--color-accent);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .headline {
+    font-size: clamp(2.1rem, 10vw, 3rem);
+  }
+
+  .subline {
+    font-size: var(--text-base);
+  }
+
+  .overlay {
+    background: rgba(17, 27, 48, 0.88);
+  }
+}

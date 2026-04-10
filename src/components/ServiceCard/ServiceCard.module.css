@@ -1,0 +1,65 @@
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-100);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.6rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+  border-left: 3px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(232,93,38,0.03) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-left-color: var(--color-accent);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.iconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  background: var(--color-navy);
+  color: var(--color-accent);
+  border-radius: var(--radius-md);
+  font-size: 1.5rem;
+  margin-bottom: 1.25rem;
+  transition: background var(--transition-base), transform var(--transition-base);
+}
+
+.card:hover .iconWrap {
+  background: var(--color-accent);
+  color: var(--color-white);
+  transform: scale(1.08);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-navy);
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.01em;
+}
+
+.desc {
+  font-size: var(--text-sm);
+  color: var(--color-gray-500);
+  line-height: 1.65;
+}

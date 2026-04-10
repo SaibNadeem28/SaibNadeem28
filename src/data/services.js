@@ -1,0 +1,86 @@
+export const services = [
+  {
+    id: 1,
+    icon: 'MdPlumbing',
+    title: 'Sewer Repairs',
+    desc: 'Full-service sewer line diagnosis, repair, and replacement for residential and commercial properties.',
+  },
+  {
+    id: 2,
+    icon: 'FaSnowflake',
+    title: 'Frozen Pipes',
+    desc: 'Fast, safe thawing of frozen pipes to prevent bursts and costly water damage to your home.',
+  },
+  {
+    id: 3,
+    icon: 'GiPipes',
+    title: 'Sewer Rodding',
+    desc: 'High-powered rodding to clear stubborn blockages and restore full flow to your main sewer line.',
+  },
+  {
+    id: 4,
+    icon: 'MdWater',
+    title: 'Sump Pump',
+    desc: 'Sump pump installation, repair, and maintenance to keep your basement dry all year long.',
+  },
+  {
+    id: 5,
+    icon: 'FaWater',
+    title: 'Water Line Repair',
+    desc: 'Repair and replacement of damaged or leaking main water supply lines — done right the first time.',
+  },
+  {
+    id: 6,
+    icon: 'FaFire',
+    title: 'Water Heater Repair',
+    desc: 'Hot water tank and water heater repair, replacement, and new installation for all makes and models.',
+  },
+  {
+    id: 7,
+    icon: 'FaTint',
+    title: 'Drain Cleaning',
+    desc: 'Professional drain cleaning for kitchens, bathrooms, and floor drains — no clog too tough.',
+  },
+  {
+    id: 8,
+    icon: 'FaToilet',
+    title: 'Clogged Toilets',
+    desc: 'Rapid unclogging and repair of running, backed-up, or malfunctioning toilets.',
+  },
+  {
+    id: 9,
+    icon: 'GiRopeBridge',
+    title: 'Rooter Service',
+    desc: 'Root intrusion removal from sewer lines using professional rooter equipment — pipe-safe techniques.',
+  },
+  {
+    id: 10,
+    icon: 'MdHotTub',
+    title: 'Jacuzzi Repair',
+    desc: 'Repair and maintenance for jacuzzis, whirlpool tubs, and jet systems — restored to full function.',
+  },
+  {
+    id: 11,
+    icon: 'FaThermometerHalf',
+    title: 'Boiler Repair',
+    desc: 'Expert boiler inspection, repair, and replacement to keep your heating system running efficiently.',
+  },
+  {
+    id: 12,
+    icon: 'FaExclamationTriangle',
+    title: 'Gas Leak Repair',
+    desc: 'Emergency gas leak detection and repair — call immediately. Safety is our top priority.',
+  },
+  {
+    id: 13,
+    icon: 'FaFileInvoiceDollar',
+    title: 'Free Estimates',
+    desc: 'Get an honest, no-obligation estimate before any work begins. No surprise charges, ever.',
+  },
+  {
+    id: 14,
+    icon: 'FaPhoneAlt',
+    title: '24/7 Emergency',
+    desc: "We're available around the clock for plumbing emergencies. Call any time — we always answer.",
+  },
+]
