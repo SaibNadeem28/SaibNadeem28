@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+server/.env
+server/node_modules/
+public/sites/
+*.log
+.DS_Store
